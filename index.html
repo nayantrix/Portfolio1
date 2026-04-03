@@ -121,7 +121,7 @@
 
   body.terminal { --bg:#000; --border:rgba(0,229,195,0.15); --border2:rgba(0,229,195,0.3); --accent:#00E5C3; --text:#00E5C3; --muted:rgba(0,229,195,0.5); font-family: var(--mono) !important; }
   body.terminal .hero-name, body.terminal .section-title, body.terminal .project-title, body.terminal .hobby-title, body.terminal .contact-big { font-family: var(--mono) !important; }
-  #mode-toggle { position: fixed; top: 1rem; right: 1.5rem; z-index: 200; font-family: var(--mono); font-size: 10px; letter-spacing: 0.15em; text-transform: uppercase; padding: 8px 16px; border: 1px solid var(--border2); background: transparent; color: var(--muted); cursor: pointer; transition: all 0.2s; }
+  #mode-toggle { font-family: var(--mono); font-size: 10px; letter-spacing: 0.15em; text-transform: uppercase; padding: 6px 14px; border: 1px solid var(--border2); background: transparent; color: var(--muted); cursor: pointer; transition: all 0.2s; white-space: nowrap; }
   #mode-toggle:hover { border-color: var(--accent); color: var(--accent); }
   .fade-in { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease, transform 0.6s ease; }
   .fade-in.visible { opacity: 1; transform: translateY(0); }
@@ -176,9 +176,8 @@
     <a href="#skills">Skills</a>
     <a href="#contact">Contact</a>
   </div>
+  <button id="mode-toggle" onclick="toggleMode()">Terminal</button>
 </nav>
-
-<button id="mode-toggle" onclick="toggleMode()">Terminal</button>
 
 <div class="hero" id="home">
   <div class="hero-tag">01 — EEE Enthusiast</div>
@@ -311,7 +310,7 @@
     </div>
 
     <div class="alt-links">
-      <a href="mailto:your@email.com" class="alt-link"><span>@</span> Direct Email</a>
+      <a href="/cdn-cgi/l/email-protection#50293f252210353d31393c7e333f3d" class="alt-link"><span>@</span> Direct Email</a>
       <a href="https://www.linkedin.com/in/rakib-arafat-nayan" target="_blank" class="alt-link"><span>in</span> LinkedIn</a>
     </div>
   </div>
@@ -408,7 +407,7 @@
   </div>
 </div>
 
-<script>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
   const fullName = "Rakib Arafat Nayan";
   const el = document.getElementById("typed");
   let i = 0;
@@ -456,10 +455,3 @@
         const siblings = e.target.parentElement?.querySelectorAll('.fade-in:not(.visible)') || [];
         siblings.forEach((s, idx) => setTimeout(() => s.classList.add('visible'), idx * 80));
         e.target.classList.add('visible');
-      }
-    });
-  }, { threshold: 0.15 });
-  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
-</script>
-</body>
-</html>
